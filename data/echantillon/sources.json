@@ -1,0 +1,22 @@
+[
+  {
+    "id_metier": "SRC-001",
+    "titre": "Données synthétiques de l'équipe",
+    "type": "synthetique",
+    "licence": "Usage pédagogique interne",
+    "date_acces": "2026-12-17",
+    "origine": "synthetique",
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SRC-003",
+    "titre": "Human Phenotype Ontology (annotations et ontologie)",
+    "type": "ontologie",
+    "url": "https://hpo.jax.org",
+    "version": "2026-12-09",
+    "licence": "Libre d'usage ; citer le consortium HPO, indiquer la version et la date, ne pas modifier le contenu (https://hpo.jax.org/app/license)",
+    "date_acces": "2026-12-16",
+    "origine": "reel",
+    "date_import": "2026-12-17"
+  }
+]

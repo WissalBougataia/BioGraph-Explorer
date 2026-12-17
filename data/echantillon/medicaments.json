@@ -1,0 +1,753 @@
+[
+  {
+    "id_metier": "MED-001",
+    "nom": "Xenazine",
+    "indications": [
+      {
+        "maladie_id": "MAL-001",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-001"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-002",
+    "nom": "Austedo",
+    "indications": [
+      {
+        "maladie_id": "MAL-001",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-002"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-003",
+    "nom": "Mestinon",
+    "indications": [
+      {
+        "maladie_id": "MAL-002",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-003"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-004",
+    "nom": "Vyvgart",
+    "indications": [
+      {
+        "maladie_id": "MAL-002",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-004"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-005",
+    "nom": "Emflaza",
+    "indications": [
+      {
+        "maladie_id": "MAL-003",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-005"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-006",
+    "nom": "Exondys 51",
+    "indications": [
+      {
+        "maladie_id": "MAL-003",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-006"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-007",
+    "nom": "Afinitor",
+    "indications": [
+      {
+        "maladie_id": "MAL-004",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-007"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-008",
+    "nom": "Sabril",
+    "indications": [
+      {
+        "maladie_id": "MAL-004",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-052",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-008"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-009",
+    "nom": "Kuvan",
+    "indications": [
+      {
+        "maladie_id": "MAL-005",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-009"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-010",
+    "nom": "Palynziq",
+    "indications": [
+      {
+        "maladie_id": "MAL-005",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-010"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-011",
+    "nom": "Cuprimine",
+    "indications": [
+      {
+        "maladie_id": "MAL-006",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-011"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-012",
+    "nom": "Syprine",
+    "indications": [
+      {
+        "maladie_id": "MAL-006",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-012"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-013",
+    "nom": "Cerezyme",
+    "indications": [
+      {
+        "maladie_id": "MAL-007",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-013"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-014",
+    "nom": "Cerdelga",
+    "indications": [
+      {
+        "maladie_id": "MAL-007",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-014"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-015",
+    "nom": "Fabrazyme",
+    "indications": [
+      {
+        "maladie_id": "MAL-008",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-015"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-016",
+    "nom": "Galafold",
+    "indications": [
+      {
+        "maladie_id": "MAL-008",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-016"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-017",
+    "nom": "Droxia",
+    "indications": [
+      {
+        "maladie_id": "MAL-009",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-017"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-018",
+    "nom": "Endari",
+    "indications": [
+      {
+        "maladie_id": "MAL-009",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-018"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-019",
+    "nom": "Hemlibra",
+    "indications": [
+      {
+        "maladie_id": "MAL-010",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-019"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-020",
+    "nom": "DDAVP",
+    "indications": [
+      {
+        "maladie_id": "MAL-010",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-020"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-021",
+    "nom": "Reblozyl",
+    "indications": [
+      {
+        "maladie_id": "MAL-011",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-021"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-022",
+    "nom": "Exjade",
+    "indications": [
+      {
+        "maladie_id": "MAL-011",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-022"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-023",
+    "nom": "Voxzogo",
+    "indications": [
+      {
+        "maladie_id": "MAL-012",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-023"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-024",
+    "nom": "Kalydeco",
+    "indications": [
+      {
+        "maladie_id": "MAL-013",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-053",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-024"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-025",
+    "nom": "Trikafta",
+    "indications": [
+      {
+        "maladie_id": "MAL-013",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-053",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      },
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-025",
+      "SUB-026",
+      "SUB-024"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-026",
+    "nom": "Prolastin-C",
+    "indications": [
+      {
+        "maladie_id": "MAL-014",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-027"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-027",
+    "nom": "Zemaira",
+    "indications": [
+      {
+        "maladie_id": "MAL-014",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-027"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-028",
+    "nom": "Esbriet",
+    "indications": [
+      {
+        "maladie_id": "MAL-015",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-020",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-028"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-029",
+    "nom": "Ofev",
+    "indications": [
+      {
+        "maladie_id": "MAL-015",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "effets_indesirables": [
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      },
+      {
+        "symptome_id": "SYM-020",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-029"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-030",
+    "nom": "Adempas",
+    "indications": [
+      {
+        "maladie_id": "MAL-018",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-030"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-031",
+    "nom": "Evkeeza",
+    "indications": [
+      {
+        "maladie_id": "MAL-019",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-031"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MED-032",
+    "nom": "Juxtapid",
+    "indications": [
+      {
+        "maladie_id": "MAL-019",
+        "source_ids": [
+          "SRC-001"
+        ],
+        "origine": "synthetique"
+      }
+    ],
+    "substances_ids": [
+      "SUB-032"
+    ],
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  }
+]
