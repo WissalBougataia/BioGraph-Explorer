@@ -1,0 +1,112 @@
+[
+  {
+    "id_metier": "INT-001",
+    "medicament_a_id": "MED-024",
+    "medicament_b_id": "MED-025",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-002",
+    "medicament_a_id": "MED-001",
+    "medicament_b_id": "MED-002",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-003",
+    "medicament_a_id": "MED-026",
+    "medicament_b_id": "MED-027",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-004",
+    "medicament_a_id": "MED-028",
+    "medicament_b_id": "MED-029",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-005",
+    "medicament_a_id": "MED-003",
+    "medicament_b_id": "MED-004",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-006",
+    "medicament_a_id": "MED-013",
+    "medicament_b_id": "MED-014",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-007",
+    "medicament_a_id": "MED-015",
+    "medicament_b_id": "MED-016",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-008",
+    "medicament_a_id": "MED-011",
+    "medicament_b_id": "MED-012",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-009",
+    "medicament_a_id": "MED-017",
+    "medicament_b_id": "MED-018",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "INT-010",
+    "medicament_a_id": "MED-019",
+    "medicament_b_id": "MED-020",
+    "description": "Interaction fictive de test (aucune valeur medicale).",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  }
+]
