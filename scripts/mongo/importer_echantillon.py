@@ -1,4 +1,5 @@
 """
+importer_echantillon.py  (echange E7)
 
 Charge les 6 fichiers JSON de data/echantillon/ dans MongoDB.
 
@@ -9,6 +10,8 @@ Charge les 6 fichiers JSON de data/echantillon/ dans MongoDB.
 - Les 6 fichiers sont lus et verifies AVANT de toucher a la base : si un
   fichier est abime, rien n'est importe.
 
+A lancer depuis la racine du projet :
+    python scripts/mongo/importer_echantillon.py
 """
 import json
 import os
