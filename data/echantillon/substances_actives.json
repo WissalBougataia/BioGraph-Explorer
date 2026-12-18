@@ -1,0 +1,290 @@
+[
+  {
+    "id_metier": "SUB-001",
+    "nom": "tetrabenazine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-002",
+    "nom": "deutetrabenazine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-003",
+    "nom": "pyridostigmine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-004",
+    "nom": "efgartigimod",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-005",
+    "nom": "deflazacort",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-006",
+    "nom": "eteplirsen",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-007",
+    "nom": "everolimus",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-008",
+    "nom": "vigabatrin",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-009",
+    "nom": "sapropterin",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-010",
+    "nom": "pegvaliase",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-011",
+    "nom": "penicillamine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-012",
+    "nom": "trientine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-013",
+    "nom": "imiglucerase",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-014",
+    "nom": "eliglustat",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-015",
+    "nom": "agalsidase beta",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-016",
+    "nom": "migalastat",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-017",
+    "nom": "hydroxyurea",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-018",
+    "nom": "L-glutamine",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-019",
+    "nom": "emicizumab",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-020",
+    "nom": "desmopressin",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-021",
+    "nom": "luspatercept",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-022",
+    "nom": "deferasirox",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-023",
+    "nom": "vosoritide",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-024",
+    "nom": "ivacaftor",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-025",
+    "nom": "elexacaftor",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-026",
+    "nom": "tezacaftor",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-027",
+    "nom": "alpha1-proteinase inhibitor",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-028",
+    "nom": "pirfenidone",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-029",
+    "nom": "nintedanib",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-030",
+    "nom": "riociguat",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-031",
+    "nom": "evinacumab",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SUB-032",
+    "nom": "lomitapide",
+    "origine": "synthetique",
+    "source_ids": [
+      "SRC-001"
+    ],
+    "date_import": "2026-12-17"
+  }
+]

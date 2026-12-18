@@ -1,0 +1,976 @@
+[
+  {
+    "id_metier": "SYM-001",
+    "nom": "Depression",
+    "definition": "Frequently experiencing feelings of being down, miserable, and/or hopeless; struggling to recover from these moods; having a pessimistic outlook on the future; feeling a pervasive sense of shame; having a low self-worth; experiencing thoughts of suicide and engaging in suicidal behavior.",
+    "synonymes": [
+      "Depression",
+      "Depressive episode",
+      "Depressivity",
+      "Depressive disorder"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000716"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-002",
+    "nom": "Seizure",
+    "definition": "A seizure is an intermittent abnormality of nervous system physiology characterized by a transient occurrence of signs and/or symptoms due to abnormal excessive or synchronous neuronal activity in the brain.",
+    "synonymes": [
+      "Epileptic seizure",
+      "Seizures",
+      "Epilepsy"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001250"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-003",
+    "nom": "Aggressive behavior",
+    "definition": "Behavior or an act aimed at harming a person, animal, or physical property (e.g., acts of physical violence; shouting, swearing, and using harsh language; slashing someone's tires).",
+    "synonymes": [
+      "Aggression",
+      "Aggressive behavior",
+      "Aggressiveness",
+      "physical aggression"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000718"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-004",
+    "nom": "Irritability",
+    "definition": "An emotional state characterized by negative feelings of heightened frustration, annoyance, or feeling upset, often triggered by internal factors (e.g., fatigue, hunger, unfulfilled desires) or external factors (e.g., social or environmental challenges). Irritability may be unpredictable, and is accompanied by a lowered threshold for emotional reactivity and observable features (speech, facial expressions, or psychomotor activity).",
+    "synonymes": [
+      "Cranky",
+      "Easily annoyed",
+      "Easily bothered",
+      "Easily upset",
+      "Grumpy",
+      "Hot-temper",
+      "Irritability",
+      "Irritable",
+      "Quick temper",
+      "Short fuse",
+      "Short tempered"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000737"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-005",
+    "nom": "Anxiety",
+    "definition": "Intense feelings of nervousness, tension, or panic often arise in response to interpersonal stresses. There is worry about the negative effects of past unpleasant experiences and future negative possibilities. Individuals may feel fearful, apprehensive, or threatened by uncertainty, and they may also have fears of falling apart or losing control.",
+    "synonymes": [
+      "Anxiety",
+      "Anxiousness",
+      "Excessive, persistent worry and fear",
+      "Anxiety disease"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000739"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-006",
+    "nom": "Fatigue",
+    "definition": "A subjective feeling of tiredness characterized by a lack of energy and motivation.",
+    "synonymes": [
+      "Fatigue",
+      "Tired",
+      "Tiredness"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0012378"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-007",
+    "nom": "Respiratory failure",
+    "definition": "A severe form of respiratory insufficiency characterized by inadequate gas exchange such that the levels of oxygen or carbon dioxide cannot be maintained within normal limits.",
+    "synonymes": [
+      "Respiratory failure"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002878"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-008",
+    "nom": "Dysphagia",
+    "definition": "Difficulty in swallowing.",
+    "synonymes": [
+      "Difficulty swallowing",
+      "Poor swallowing",
+      "Swallowing difficulties",
+      "Swallowing difficulty",
+      "Deglutition disorder"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002015"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-009",
+    "nom": "Dyspnea",
+    "definition": "Difficult or labored breathing. Dyspnea is a subjective feeling only the patient can rate, e.g., on a Borg scale.",
+    "synonymes": [
+      "Abnormal breathing",
+      "Breathing difficulty",
+      "Difficult to breathe",
+      "Difficulty breathing",
+      "Dyspnoea",
+      "Shortness of breath",
+      "Trouble breathing",
+      "Panting"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002094"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-010",
+    "nom": "Congestive heart failure",
+    "definition": "The presence of an abnormality of cardiac function that is responsible for the failure of the heart to pump blood at a rate that is commensurate with the needs of the tissues or a state in which abnormally elevated filling pressures are required for the heart to do so. Heart failure is frequently related to a defect in myocardial contraction.",
+    "synonymes": [
+      "CHF",
+      "Cardiac failure",
+      "Cardiac failures",
+      "Cardiac insufficiency",
+      "Chronic heart failure",
+      "Heart failure"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001635"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-011",
+    "nom": "Arrhythmia",
+    "definition": "Any cardiac rhythm other than the normal sinus rhythm. Such a rhythm may be either of sinus or ectopic origin and either regular or irregular. An arrhythmia may be due to a disturbance in impulse formation or conduction or both.",
+    "synonymes": [
+      "Abnormal heart rate",
+      "Arrhythmias",
+      "Cardiac arrhythmia",
+      "Cardiac arrhythmias",
+      "Cardiac rhythm disturbances",
+      "Heart rhythm disorders",
+      "Irregular heart beat",
+      "Irregular heartbeat"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0011675"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-012",
+    "nom": "Muscle weakness",
+    "definition": "Reduced strength of muscles.",
+    "synonymes": [
+      "Muscle weakness",
+      "Muscular weakness"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001324"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-013",
+    "nom": "Difficulty climbing stairs",
+    "definition": "Reduced ability to climb stairs.",
+    "synonymes": [
+      "Difficulty walking up stairs"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0003551"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-014",
+    "nom": "Hypertension",
+    "definition": "The presence of chronic increased pressure in the systemic arterial system.",
+    "synonymes": [
+      "Arterial hypertension",
+      "Systemic hypertension",
+      "High blood pressure"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000822"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-015",
+    "nom": "Cirrhosis",
+    "definition": "A chronic disorder of the liver in which liver tissue becomes scarred and is partially replaced by regenerative nodules and fibrotic tissue resulting in loss of liver function.",
+    "synonymes": [
+      "Hepatic cirrhosis",
+      "Scar tissue replaces healthy tissue in the liver",
+      "Liver cirrhosis"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001394"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-016",
+    "nom": "Hepatomegaly",
+    "definition": "Abnormally increased size of the liver.",
+    "synonymes": [
+      "Enlarged liver"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002240"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-017",
+    "nom": "Splenomegaly",
+    "definition": "Abnormal increased size of the spleen.",
+    "synonymes": [
+      "Increased spleen size",
+      "Large spleen"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001744"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-018",
+    "nom": "Jaundice",
+    "definition": "Yellow pigmentation of the skin due to bilirubin, which in turn is the result of increased bilirubin concentration in the bloodstream.",
+    "synonymes": [
+      "Icterus",
+      "Jaundice",
+      "Yellow skin",
+      "Yellowing of the skin"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000952"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-019",
+    "nom": "Diarrhea",
+    "definition": "Abnormally increased frequency (usually defined as three or more) loose or watery bowel movements a day.",
+    "synonymes": [
+      "Diarrhea",
+      "Diarrhoea",
+      "Watery stool"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002014"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-020",
+    "nom": "Nausea",
+    "definition": "A sensation of unease in the stomach together with an urge to vomit.",
+    "synonymes": [
+      "Nausea"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002018"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-021",
+    "nom": "Renal insufficiency",
+    "definition": "A reduction in the level of performance of the kidneys in areas of function comprising the concentration of urine, removal of wastes, the maintenance of electrolyte balance, homeostasis of blood pressure, and calcium metabolism.",
+    "synonymes": [
+      "Renal failure",
+      "Renal failure in adulthood"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000083"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-022",
+    "nom": "Arthralgia",
+    "definition": "Joint pain.",
+    "synonymes": [
+      "Arthralgias",
+      "Joint pain",
+      "Arthritic pain",
+      "Joint pains"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002829"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-023",
+    "nom": "Splenic rupture",
+    "definition": "A breach of the capsule of the spleen.",
+    "synonymes": [
+      "Ruptured spleen",
+      "Splenic rupture"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0012223"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-024",
+    "nom": "Joint swelling",
+    "synonymes": [
+      "Joint swelling"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001386"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-025",
+    "nom": "Reduced factor VIII activity",
+    "definition": "Reduced activity of coagulation factor VIII. Factor VIII (fVIII) is a cofactor in the intrinsic clotting cascade that is activated to fVIIIa in the presence of minute quantities of thrombin. fVIIIa acts as a receptor, for factors IXa and X.",
+    "synonymes": [
+      "Factor VIII deficiency"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0003125"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-026",
+    "nom": "Bleeding with minor or no trauma",
+    "definition": "Significant bleeding or hemorrhage without significant precipitating factor.",
+    "synonymes": [
+      "Bleeding with minor or no trauma",
+      "Easy bleeding"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0011889"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-027",
+    "nom": "Hydrocephalus",
+    "definition": "Hydrocephalus is an active distension of the ventricular system of the brain resulting from inadequate passage of CSF from its point of production within the cerebral ventricles to its point of absorption into the systemic circulation.",
+    "synonymes": [
+      "Hydrocephaly",
+      "Nonsyndromal hydrocephalus",
+      "Too much cerebrospinal fluid in the brain"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000238"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-028",
+    "nom": "Frontal bossing",
+    "definition": "Bilateral bulging of the lateral frontal bone prominences with relative sparing of the midline.",
+    "synonymes": [
+      "Frontal protuberance",
+      "Skull bossing"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002007"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-029",
+    "nom": "Respiratory distress",
+    "definition": "Respiratory distress is objectively observable as the physical or emotional consequences from the experience of dyspnea. The physical presentation of respiratory distress is generally referred to as labored breathing, while the sensation of respiratory distress is called shortness of breath or dyspnea.",
+    "synonymes": [
+      "Breathing difficulties",
+      "Labored breathing",
+      "Laboured breathing"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002098"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-030",
+    "nom": "Depressed nasal bridge",
+    "definition": "Posterior positioning of the nasal root in relation to the overall facial profile for age.",
+    "synonymes": [
+      "Depressed bridge of nose",
+      "Depressed nasal bridge",
+      "Depressed nasal root",
+      "Flat bridge of nose",
+      "Flat nasal bridge",
+      "Flat nasal root",
+      "Flat, nasal bridge",
+      "Flattened nasal bridge",
+      "Low nasal bridge",
+      "Low nasal root",
+      "Recessed nasal root",
+      "Retruded bridge of nose",
+      "Retruded nasal bridge",
+      "Concave bridge of nose",
+      "Concave nasal bridge",
+      "Depressed nasal root/bridge"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0005280"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-031",
+    "nom": "Feeding difficulties",
+    "definition": "Impaired ability to eat related to problems gathering food and getting ready to suck, chew, or swallow it.",
+    "synonymes": [
+      "Decreased oral intake",
+      "Feeding difficulties",
+      "Feeding problems",
+      "Poor feeding"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0011968"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-032",
+    "nom": "Bronchiectasis",
+    "definition": "Persistent abnormal dilatation of the bronchi owing to localized and irreversible destruction and widening of the large airways.",
+    "synonymes": [
+      "Permanent enlargement of the airways of the lungs"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002110"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-033",
+    "nom": "Chronic sinusitis",
+    "definition": "A chronic form of sinusitis.",
+    "synonymes": [
+      "Chronic sinus disease",
+      "Sinusitis, chronic"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0011109"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-034",
+    "nom": "Hepatic fibrosis",
+    "definition": "The presence of excessive fibrous connective tissue in the liver. Fibrosis is a reparative or reactive process.",
+    "synonymes": [
+      "Liver fibrosis"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001395"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-035",
+    "nom": "Hepatitis",
+    "definition": "Inflammation of the liver.",
+    "synonymes": [
+      "Liver inflammation"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0012115"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-036",
+    "nom": "Abnormal pulmonary interstitial morphology",
+    "definition": "Abnormality of the lung parenchyma extending to the pulmonary interstitium and leading to diffuse pulmonary fibrosis.",
+    "synonymes": [
+      "Abnormal lung parenchyma morphology",
+      "Abnormality in area between air sacs in lung",
+      "Interstitial lung disease",
+      "Interstitial pulmonary disease"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0006530"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-037",
+    "nom": "Acrocyanosis",
+    "definition": "Bluish discoloration of the skin of the hands or feet.",
+    "synonymes": [
+      "Persistent blue color of hands or feet",
+      "Persistent blue colour of hands or feet"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001063"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-038",
+    "nom": "Pulmonary fibrosis",
+    "definition": "Replacement of normal lung tissues by fibroblasts and collagen.",
+    "synonymes": [
+      "Pulmonary scarring"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002206"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-039",
+    "nom": "Hearing impairment",
+    "definition": "A decreased magnitude of the sensory perception of sound.",
+    "synonymes": [
+      "Deafness",
+      "Hearing defect",
+      "Hearing impairment",
+      "Hypacusis",
+      "Hearing loss",
+      "Hypoacusis"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000365"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-040",
+    "nom": "Recurrent otitis media",
+    "definition": "Increased susceptibility to otitis media, as manifested by recurrent episodes of otitis media.",
+    "synonymes": [
+      "Frequent otitis media",
+      "Multiple episodes of otitis media",
+      "Otitis media, recurrent",
+      "Recurrent episodes of otitis media",
+      "Recurrent middle ear infection",
+      "Susceptibility to otitis media"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000403"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-041",
+    "nom": "Cataract",
+    "definition": "A cataract is an opacity or clouding that develops in the crystalline lens of the eye or in its capsule.",
+    "synonymes": [
+      "Cataracts",
+      "Clouding of the lens of the eye",
+      "Cloudy lens",
+      "Lens opacities",
+      "Lens opacity"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000518"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-042",
+    "nom": "Malar flattening",
+    "definition": "Underdevelopment of the malar prominence of the jugal bone (zygomatic bone in mammals), appreciated in profile, frontal view, and/or by palpation.",
+    "synonymes": [
+      "Decreased size of malar bone",
+      "Depressed malar region",
+      "Flat cheekbone",
+      "Malar hypoplasia",
+      "Underdevelopment of malar bone",
+      "Zygomatic flattening",
+      "Hypotrophic malar bone"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0000272"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-043",
+    "nom": "Mitral regurgitation",
+    "definition": "An abnormality of the mitral valve characterized by insufficiency or incompetence of the mitral valve resulting in retrograde leaking of blood through the mitral valve upon ventricular contraction.",
+    "synonymes": [
+      "Mitral incompetence",
+      "Mitral insufficiency",
+      "Mitral valve insufficiency",
+      "Mitral valve regurgitation",
+      "Mitral regurgitation, mild"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001653"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-044",
+    "nom": "Scoliosis",
+    "definition": "The presence of an abnormal lateral curvature of the spine.",
+    "synonymes": [
+      "Cobb angle greater than ten degrees"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002650"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-045",
+    "nom": "Pulmonary arterial hypertension",
+    "definition": "Pulmonary hypertension is defined mean pulmonary artery pressure of 25mmHg or more and pulmonary capillary wedge pressure of 15mmHg or less when measured by right heart catheterisation at rest and in a supine position.",
+    "synonymes": [
+      "Increased blood pressure in blood vessels of lungs",
+      "Pulmonary artery hypertension",
+      "Primary pulmonary hypertension"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002092"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-046",
+    "nom": "Exertional dyspnea",
+    "definition": "Perceived difficulty to breathe that occurs with exercise or exertion and improves with rest.",
+    "synonymes": [
+      "Exertional breathlessness",
+      "Exertional dyspnoea",
+      "Shortness of breathing upon physical activity"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002875"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-047",
+    "nom": "Hepatic steatosis",
+    "definition": "Steatosis is a term used to denote lipid accumulation within hepatocytes.",
+    "synonymes": [
+      "Fatty infiltration of liver",
+      "Fatty liver",
+      "Liver steatosis",
+      "Steatosis"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001397"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-048",
+    "nom": "Sudden cardiac death",
+    "definition": "The heart suddenly and unexpectedly stops beating resulting in death within a short time period (generally within 1 h of symptom onset).",
+    "synonymes": [
+      "Premature sudden cardiac death",
+      "Sudden cardiac death"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001645"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-049",
+    "nom": "Syncope",
+    "definition": "A transient loss of consciousness (i.e., characterized by a rapid onset, a short duration, and a spontaneous and complete recovery) due to cerebral hypoperfusion.",
+    "synonymes": [
+      "Fainting spell"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001279"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-050",
+    "nom": "Abnormal T-wave",
+    "definition": "An abnormality of the T wave on the electrocardiogram, which mainly represents the repolarization of the ventricles.",
+    "synonymes": [
+      "EKG: T-wave abnormalities",
+      "T-wave abnormalities"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0005135"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-051",
+    "nom": "Abnormal autonomic nervous system physiology",
+    "definition": "A functional abnormality of the autonomic nervous system.",
+    "synonymes": [
+      "Autonomic dysfunction",
+      "Autonomic dysregulation",
+      "Dysautonomia"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0012332"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-052",
+    "nom": "Visual field defect",
+    "synonymes": [
+      "Partial loss of field of vision",
+      "Visual field defects"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0001123"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "SYM-053",
+    "nom": "Headache",
+    "definition": "Cephalgia, or pain sensed in various parts of the head, not confined to the area of distribution of any nerve.",
+    "synonymes": [
+      "Headache",
+      "Headaches"
+    ],
+    "codes_externes": {
+      "hpo": "HP:0002315"
+    },
+    "origine": "reel",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  }
+]

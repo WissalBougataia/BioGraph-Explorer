@@ -1,0 +1,1082 @@
+[
+  {
+    "id_metier": "MAL-001",
+    "nom": "Huntington disease",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Huntington disease.",
+    "categories": [
+      "neurologique"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:399"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-003",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-004",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-005",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-002",
+    "nom": "Myasthenia gravis",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Myasthenia gravis.",
+    "categories": [
+      "neurologique"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:589"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-006",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-007",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-008",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-009",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-003",
+    "nom": "Duchenne muscular dystrophy",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Duchenne muscular dystrophy.",
+    "categories": [
+      "neurologique"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:310200"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-010",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-007",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-011",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-012",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-013",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-004",
+    "nom": "Tuberous sclerosis complex",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Tuberous sclerosis complex.",
+    "categories": [
+      "neurologique"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:805"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-014",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-007",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-003",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-005",
+    "nom": "Phenylketonuria",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Phenylketonuria.",
+    "categories": [
+      "endocrinienne_metabolique"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:261600"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-003",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-004",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-005",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-006",
+    "nom": "Wilson disease",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Wilson disease.",
+    "categories": [
+      "endocrinienne_metabolique"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:277900"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-015",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-016",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-017",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-018",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-007",
+    "nom": "Gaucher disease",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Gaucher disease.",
+    "categories": [
+      "endocrinienne_metabolique"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:355"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-016",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-015",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-017",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-006",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-008",
+    "nom": "Fabry disease",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Fabry disease.",
+    "categories": [
+      "endocrinienne_metabolique"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:301500"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-020",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-014",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-010",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-009",
+    "nom": "Sickle cell anemia",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Sickle cell anemia.",
+    "categories": [
+      "autre"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:603903"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-016",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-014",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-018",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-017",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-021",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-010",
+    "nom": "Hemophilia A",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Hemophilia A.",
+    "categories": [
+      "autre"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:98878"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-022",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-023",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-024",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-025",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-026",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-011",
+    "nom": "Beta-thalassemia major",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Beta-thalassemia major.",
+    "categories": [
+      "autre"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:231214"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-016",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-015",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-017",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-018",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-012",
+    "nom": "Achondroplasia",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Achondroplasia.",
+    "categories": [
+      "autre"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:100800"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-027",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-028",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-029",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-030",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-031",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-013",
+    "nom": "Cystic fibrosis",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Cystic fibrosis.",
+    "categories": [
+      "respiratoire"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:219700"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-019",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-015",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-016",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-032",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-033",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-014",
+    "nom": "Alpha-1-antitrypsin deficiency",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Alpha-1-antitrypsin deficiency.",
+    "categories": [
+      "respiratoire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:60"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-015",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-032",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-018",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-034",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-035",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-015",
+    "nom": "Idiopathic pulmonary fibrosis",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Idiopathic pulmonary fibrosis.",
+    "categories": [
+      "respiratoire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:2032"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-032",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-006",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-036",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-037",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-038",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-016",
+    "nom": "Primary ciliary dyskinesia",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Primary ciliary dyskinesia.",
+    "categories": [
+      "respiratoire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:244"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-032",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-007",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-039",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-027",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-040",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-017",
+    "nom": "Marfan syndrome",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Marfan syndrome.",
+    "categories": [
+      "cardiovasculaire"
+    ],
+    "codes_externes": {
+      "hpo": "OMIM:154700"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-010",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-041",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-042",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-043",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-044",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-018",
+    "nom": "Chronic thromboembolic pulmonary hypertension",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Chronic thromboembolic pulmonary hypertension.",
+    "categories": [
+      "cardiovasculaire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:70591"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-001",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-010",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-006",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-045",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-046",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-019",
+    "nom": "Homozygous familial hypercholesterolemia",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Homozygous familial hypercholesterolemia.",
+    "categories": [
+      "cardiovasculaire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:391665"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-014",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-022",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-009",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-047",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-048",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  },
+  {
+    "id_metier": "MAL-020",
+    "nom": "Isolated congenital long QT syndrome",
+    "description": "Description provisoire de l'echantillon (a remplacer par une source) : Isolated congenital long QT syndrome.",
+    "categories": [
+      "cardiovasculaire"
+    ],
+    "codes_externes": {
+      "hpo": "ORPHA:101016"
+    },
+    "symptomes_associes": [
+      {
+        "symptome_id": "SYM-002",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-049",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-050",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-048",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      },
+      {
+        "symptome_id": "SYM-051",
+        "source_ids": [
+          "SRC-003"
+        ],
+        "origine": "reel"
+      }
+    ],
+    "origine": "reel",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "date_import": "2026-12-17"
+  }
+]
