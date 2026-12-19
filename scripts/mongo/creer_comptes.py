@@ -13,8 +13,6 @@ Les mots de passe ne sont JAMAIS dans le code ni sur GitHub : ils viennent du fi
 Le script est rejouable : si un compte existe deja, son mot de passe et son role sont
 remis a jour. Il ne touche pas aux fiches.
 
-A lancer depuis la racine du projet, MongoDB allume :
-    python scripts/mongo/creer_comptes.py
 """
 import os
 import sys
@@ -59,14 +57,33 @@ def client_pour(hote, port, nom_base, utilisateur=None, mot_de_passe=None):
     return MongoClient(**options)
 
 
+class ErreurCompte(Exception):
+    """Un compte n'a pas pu etre cree ou mis a jour. Le message ne contient jamais de mot de passe."""
+
+
+def decrire(erreur):
+    """
+    Resume une erreur MongoDB en une ligne. On coupe au premier '{' : apres, MongoDB recopie
+    la commande envoyee, qui peut contenir un mot de passe.
+    """
+    if not isinstance(erreur, OperationFailure):
+        return str(erreur).split("{")[0].strip()
+    details = erreur.details or {}
+    message = str(details.get("errmsg", erreur)).split("{")[0].strip()
+    return f"{message} (code {erreur.code}, {details.get('codeName', '?')})"
+
+
 def creer_ou_mettre_a_jour(db, nom, mot_de_passe, role):
     """Cree le compte, ou met a jour son mot de passe et son role. Renvoie 'cree' ou 'mis a jour'."""
     roles = [{"role": role, "db": db.name}]
-    if db.command("usersInfo", nom)["users"]:
-        db.command("updateUser", nom, pwd=mot_de_passe, roles=roles)
-        return "mis a jour"
-    db.command("createUser", nom, pwd=mot_de_passe, roles=roles)
-    return "cree"
+    etape = "usersInfo"
+    try:
+        existe = bool(db.command("usersInfo", nom)["users"])
+        etape = "updateUser" if existe else "createUser"
+        db.command(etape, nom, pwd=mot_de_passe, roles=roles)
+    except OperationFailure as erreur:
+        raise ErreurCompte(f"commande {etape} refusee : {decrire(erreur)}") from None
+    return "mis a jour" if existe else "cree"
 
 
 def authentification_activee(hote, port, nom_base):
@@ -154,19 +171,20 @@ def main():
         sys.exit(1)
     print(f"Connexion OK, base : {nom_base}\n")
 
-    ok = True
+    actions = {}
+    avertissements = []
     try:
         db = client[nom_base]
-        actions = {}
         for compte in COMPTES:
-            actions[compte["nom"]] = creer_ou_mettre_a_jour(
-                db, compte["nom"], mots[compte["nom"]], compte["role"])
-    except OperationFailure as erreur:
-        if erreur.code == CODE_NON_AUTORISE:
-            print("ERREUR : l'authentification est deja activee et MONGO_URI n'a pas les droits.")
-            print("MONGO_URI doit contenir le compte biograph_import (dbOwner).")
-        else:
-            print(f"ERREUR MongoDB : {erreur}")
+            nom = compte["nom"]
+            try:
+                actions[nom] = creer_ou_mettre_a_jour(db, nom, mots[nom], compte["role"])
+            except ErreurCompte as erreur:
+                # On n'arrete pas : si le compte existe deja, les tests ci-dessous le verifieront.
+                actions[nom] = "inchange"
+                avertissements.append(f"{nom} : {erreur}")
+    except PyMongoError as erreur:
+        print(f"ERREUR MongoDB : {decrire(erreur)}")
         sys.exit(1)
     finally:
         client.close()
@@ -176,21 +194,31 @@ def main():
         lecture_ok = tester_lecture(hote, port, nom_base, mots["biograph_lecture"])
         auth = authentification_activee(hote, port, nom_base)
         refus = lecture_refuse_ecriture(
-            hote, port, nom_base, mots["biograph_lecture"], mots["biograph_import"]) if auth else None
+            hote, port, nom_base, mots["biograph_lecture"], mots["biograph_import"]
+        ) if (auth and lecture_ok and import_ok) else None
     except PyMongoError as erreur:
-        print(f"ERREUR MongoDB : {erreur}")
+        print(f"ERREUR MongoDB : {decrire(erreur)}")
         sys.exit(1)
 
     print(f"biograph_import  (dbOwner) : {actions['biograph_import']:<10} | connexion et ecriture : "
           f"{'OK' if import_ok else 'ECHEC'}")
     print(f"biograph_lecture (read)    : {actions['biograph_lecture']:<10} | connexion et lecture   : "
           f"{'OK' if lecture_ok else 'ECHEC'}")
+    for avertissement in avertissements:
+        print(f"  Attention, compte non mis a jour : {avertissement}")
+    if avertissements:
+        print("  Les comptes ont ete testes tels qu'ils existent : leurs mots de passe doivent "
+              "etre ceux du fichier .env.")
     ok = import_ok and lecture_ok
 
     if auth:
         print("authentification MongoDB   : activee")
-        print(f"le compte de lecture est refuse en ecriture : {'oui' if refus else 'NON'}")
-        ok = ok and refus
+        if refus is None:
+            print("le compte de lecture est refuse en ecriture : non verifie (connexion en echec ci-dessus)")
+            ok = False
+        else:
+            print(f"le compte de lecture est refuse en ecriture : {'oui' if refus else 'NON'}")
+            ok = ok and refus
     else:
         print("authentification MongoDB   : NON activee")
         print("  Les comptes existent, mais MongoDB accepte encore toute connexion sans identifiant.")
